@@ -1,12 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-  <!-- device trees -->
-  <project name="motorola-sm8450-devs/android_device_motorola_sm8475-common" path="device/motorola/sm8475-common" remote="github" revision="lineage-24.0"/>
-  <project name="motorola-sm8450-devs/android_device_motorola_hiphi" path="device/motorola/hiphi" remote="github" revision="lineage-24.0"/>
-
   <!-- kernel -->
-  <project name="motorola-sm8450-devs/android_kernel_motorola_sm8475" path="kernel/motorola/sm8475" remote="github" revision="lineage-24.0"/>
-  <project name="motorola-sm8450-devs/android_kernel_motorola_sm8475-devicetrees" path="kernel/motorola/sm8475-devicetrees" remote="github" revision="lineage-24.0"/>
+   <project name="motorola-sm8450-devs/android_kernel_motorola_sm8475-devicetrees" path="kernel/motorola/sm8475-devicetrees" remote="github" revision="lineage-24.0"/>
   <project name="motorola-sm8450-devs/android_kernel_motorola_sm8475-modules" path="kernel/motorola/sm8475-modules" remote="github" revision="lineage-24.0"/>
 
   <!-- vendor -->

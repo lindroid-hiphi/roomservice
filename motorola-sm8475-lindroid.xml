@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="lindroid-hiphi"
+          fetch="https://github.com/lindroid-hiphi"
+          revision="lindroid-24" />
+
+  <project path="device/motorola/hiphi" name="android_device_motorola_hiphi" remote="lindroid-hiphi" revision="lindroid-24"/>
+  <project path="device/motorola/sm8475-common" name="android_device_motorola_sm8475-common" remote="lindroid-hiphi" revision="lindroid-24"/>
+  <project path="kernel/motorola/sm8475" name="android_kernel_motorola_sm8475" remote="lindroid-hiphi" revision="lindroid-24"/>
+</manifest>

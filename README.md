@@ -1,3 +1,6 @@
+# Coming Soon: instructions for building lindroid in the lineageOS-24.0 tree
+
+# Original content follows
 # Lineage buildscripts
 ========================
 
@@ -24,10 +27,10 @@ If you've already synced Lineage-Sources:
 
 Building
 ----------
-    # cd into your ROM's folder
-    curl https://raw.githubusercontent.com/motorola-sm8450-devs/local_manifests/lineage-24.0/hiphi_clean_build.sh > hiphi_clean_build.sh
-    curl https://raw.githubusercontent.com/motorola-sm8450-devs/local_manifests/lineage-24.0/hiphi_dirty_build.sh > hiphi_dirty_build.sh
-    ./hiphi_clean_build.sh // for hiphi clean builds
-    ./hiphi_dirty_build.sh // for hiphi dirty builds
+    . /build/envsetup.sh
+    lunch lineage_hiphi-cp2a-userdebug (or -user or -eng, and cp2a may change with maturity of the lineageOS repo)
+    m bacon
 
-I made these modified scripts for convenience plus logs terminal output to files for easy scrolling later in your favorite text editor.
+RAM hogging tips: use zram. add swap on an SSD if you must. sudo apt purge fwupd systemd-oomd
+fwupd interferes with fastboot and systemd-oomd does not respect traditional OOM limters and regularly nukes your build terminal without getting close to exceeding available "memory" 
+android 17 seems to be able to gobble over 70GB "memory" at peak graphing and packaging.

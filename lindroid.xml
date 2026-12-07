@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="lindroid-hiphi"
+          fetch="https://github.com/lindroid-hiphi"
+          revision="lindroid-24" />
+
+  <remote name="Linux-on-droid"
+          fetch="https://github.com/Linux-on-droid"
+          revision="lindroid-21" />
+
+  <!-- Vendor & Out-of-tree projects -->
+  <project path="external/lxc" name="external_lxc" remote="lindroid-hiphi" />
+  <project path="libhybris" name="libhybris" remote="lindroid-hiphi" />
+  <project path="vendor/extra" name="vendor_extra" remote="Linux-on-droid" />
+  <project path="vendor/lindroid" name="vendor_lindroid" remote="lindroid-hiphi" />
+  <project path="patches" name="lindroid-24_patches" remote="lindroid-hiphi" />
+</manifest>
