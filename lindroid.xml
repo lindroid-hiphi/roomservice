@@ -10,4 +10,6 @@
   <project path="vendor/extra" name="vendor_extra" remote="lindroid-hiphi" revision="lindroid-24" />
   <project path="vendor/lindroid" name="vendor_lindroid" remote="lindroid-hiphi" revision="lindroid-24" />
   <project path="patches" name="lindroid-24_patches" remote="lindroid-hiphi" revision="lindroid-24" />
+  <project path="lindroid-rootfs" name="lindroid-rootfs" remote="lindroid-hiphi" revision="trixie" />
+  <project path="rootfs-templates" name="rootfs-templates" remote="lindroid-hiphi" revision="lindroid-24" />
 </manifest>
